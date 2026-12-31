@@ -19,6 +19,13 @@ This application aims to:
 - Handle **loading, empty, error, no-results, and long-input** states cleanly with accessible controls across desktop, tablet, and mobile viewports.
 
 ---
+## Live Demo
+
+**Production URL:** [https://filesure-company-search-lyart-two.vercel.app/](https://filesure-company-search-lyart-two.vercel.app/)
+
+**GitHub Repository:** [https://github.com/Aditya2005-programmer/filesure-company-search](https://github.com/Aditya2005-programmer/filesure-company-search)
+
+The application is deployed on Vercel and available publicly.
 
 ## Features
 
@@ -193,8 +200,10 @@ This app is a static Vite SPA with no backend or environment variables required.
    - **Output Directory:** `dist`
    - **Install Command:** `npm install`
 4. Deploy. `public/companies.csv` is bundled into `dist/companies.csv` and served directly at `/companies.csv` via Vite's `BASE_URL`.
+   
+**Live Production Deployment:** [https://filesure-company-search-lyart-two.vercel.app/](https://filesure-company-search-lyart-two.vercel.app/)
 
-*(No live deployment URL is included here because this repository has not yet been deployed to Vercel.)*
+**Hosting:** Vercel (Hobby plan).
 
 ---
 
